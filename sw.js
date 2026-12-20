@@ -1,6 +1,6 @@
-const CACHE_NAME = 'kasir-offline-v1';
+const CACHE_NAME = 'kasir-offline-v2';
 const ASSETS_TO_CACHE = [
-  './kasir_offline.html',
+  './index.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'
