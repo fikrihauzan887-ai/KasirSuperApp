@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kasir-offline-v3';
+const CACHE_NAME = 'kasir-offline-v4';
 const ASSETS_TO_CACHE = [
   './index.html',
   './manifest.json',
@@ -31,7 +31,7 @@ self.addEventListener('fetch', (event) => {
     caches.match(event.request).then((response) => {
       return response || fetch(event.request);
     }).catch(() => {
-      return caches.match('./kasir_offline.html');
+      return caches.match('./index.html');
     })
   );
 });
