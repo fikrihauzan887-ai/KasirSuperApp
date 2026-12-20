@@ -2,7 +2,7 @@
   "name": "Kasir Super App",
   "short_name": "Kasir",
   "description": "Aplikasi kasir offline dengan harga grosir, struk foto, dan laporan untung rugi.",
-  "start_url": "./KasirSuperApp/index.html",
+  "start_url": "/KasirSuperApp/index.html",
   "scope": "/KasirSuperApp/",
   "display": "standalone",
   "background_color": "#f8fafc",
