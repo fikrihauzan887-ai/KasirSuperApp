@@ -2,7 +2,7 @@
   "name": "Kasir Offline",
   "short_name": "Kasir",
   "description": "Aplikasi kasir offline dengan harga grosir, struk foto, dan laporan untung rugi.",
-  "start_url": "./kasir_offline.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#0f172a",
